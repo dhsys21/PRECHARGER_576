@@ -2774,21 +2774,6 @@ void __fastcall TTotalForm::ShowSignal(TAdvSmoothPanel *advPanel, bool bOn)
 	}
 }
 //---------------------------------------------------------------------------
-void __fastcall TTotalForm::pnlTrayPosClick(TObject *Sender)
-{
-    Edit1->Visible = !Edit1->Visible;
-}
-//---------------------------------------------------------------------------
-void __fastcall TTotalForm::Edit1KeyPress(TObject *Sender, System::WideChar &Key)
-{
-    if(Key == VK_RETURN){
-        if(Edit1->Text == "1" || Edit1->Text == "2"){
-            pnlTrayPos->Caption->Text = Edit1->Text;
-            Edit1->Visible = false;
-        }
-	}
-}
-//---------------------------------------------------------------------------
 void __fastcall TTotalForm::PasswordBtnClick(TObject *Sender)
 {
     WideString message = Form_Language->msgInvalidPwd;

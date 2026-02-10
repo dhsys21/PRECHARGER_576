@@ -234,7 +234,6 @@ __published:	// IDE-managed Components
 	TPanel *pnlPos;
 	TAdvSmoothPanel *pnlTrayPosTitle;
 	TAdvSmoothPanel *pnlTrayPos;
-	TEdit *Edit1;
 	TGroupBox *GroupBox1;
 	TEdit *editModelName;
 	TPanel *Panel5;
@@ -293,8 +292,6 @@ __published:	// IDE-managed Components
 	void __fastcall Timer_FinishChargingTimer(TObject *Sender);
 	void __fastcall Timer_ResetTimer(TObject *Sender);
 	void __fastcall Timer_RebootTimer(TObject *Sender);
-	void __fastcall pnlTrayPosClick(TObject *Sender);
-	void __fastcall Edit1KeyPress(TObject *Sender, System::WideChar &Key);
 	void __fastcall btnDisconnPRECHARGERClick(TObject *Sender);
 	void __fastcall PasswordBtnClick(TObject *Sender);
 	void __fastcall cancelBtn2Click(TObject *Sender);

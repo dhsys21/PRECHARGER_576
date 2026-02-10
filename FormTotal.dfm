@@ -1792,8 +1792,8 @@ object TotalForm: TTotalForm
       Caption.Font.Height = -11
       Caption.Font.Name = 'Tahoma'
       Caption.Font.Style = []
-      Caption.ColorStart = clWhite
-      Caption.ColorEnd = clWhite
+      Caption.ColorStart = clBlack
+      Caption.ColorEnd = clBlack
       Caption.LineColor = clBlack
       Caption.Line = False
       Caption.TextAlignment = taCenter
@@ -1808,7 +1808,6 @@ object TotalForm: TTotalForm
       Fill.ShadowOffset = 0
       Fill.Glow = gmNone
       Version = '1.5.2.1'
-      OnClick = pnlTrayPosClick
       TabOrder = 14
       TMSStyle = 0
     end
@@ -6330,24 +6329,6 @@ object TotalForm: TTotalForm
     TabOrder = 7
     Visible = False
   end
-  object Edit1: TEdit
-    Left = 243
-    Top = 11
-    Width = 36
-    Height = 29
-    Alignment = taCenter
-    Font.Charset = DEFAULT_CHARSET
-    Font.Color = clBlack
-    Font.Height = -17
-    Font.Name = 'Tahoma'
-    Font.Style = [fsBold]
-    ImeName = 'Microsoft Office IME 2007'
-    ParentFont = False
-    TabOrder = 8
-    Text = '2'
-    Visible = False
-    OnKeyPress = Edit1KeyPress
-  end
   object pPassword: TPanel
     Left = 299
     Top = 42
@@ -6363,7 +6344,7 @@ object TotalForm: TTotalForm
     Font.Name = 'Tahoma'
     Font.Style = []
     ParentFont = False
-    TabOrder = 9
+    TabOrder = 8
     Visible = False
     object Panel61: TPanel
       Left = 7
